@@ -18,8 +18,8 @@ On the third day, a CoCanDa representative, an Army Major stationed on Earth, re
 | Time | 26 January 2021, 06:41:18 UTC |
 | IOC Domain | `pashter[.]com` |
 | IOC IP | `93.99.104.210` |
-| Filename | `puzzleToCoCanDa.PDF` |
-| Attachment Type | ZIP archive disguised as a PDF |
+| Filename | `puzzleToCoCanDa` |
+| Attachment Type | ZIPPED disguised as a PDF |
 | Sender | `bill.jobs[@]microapple.com` |
 | Recipient | `themajoronearth@gmail.com` |
 | Reply-To | `negeja3921[@]pashter[.]com` |
